@@ -6,6 +6,7 @@
   <a href="https://alsrr.com"><img src="https://img.shields.io/badge/Live-alsrr.com-F4B41A?style=for-the-badge&logo=googlechrome&logoColor=0A1B3D" alt="alsrr.com"></a>
   <a href="https://laststory.info"><img src="https://img.shields.io/badge/Live-laststory.info-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="laststory.info"></a>
   <a href="https://storytoday.net"><img src="https://img.shields.io/badge/Live-storytoday.net-E98383?style=for-the-badge&logo=googlechrome&logoColor=white" alt="storytoday.net"></a>
+  <a href="https://mukhtabar.net"><img src="https://img.shields.io/badge/Live-mukhtabar.net-7B3FE4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="mukhtabar.net"></a>
 </p>
 
 ### 👋 About me
@@ -50,10 +51,18 @@ I'm a **full-stack web developer from Gaza, Palestine** 🇵🇸. I build produc
       <code>Laravel</code> <code>Editorial dashboard</code> <code>Podcasts</code> <code>RTL</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://mukhtabar.net"><img src="assets/mukhtabar.jpg" alt="mukhtabar.net"></a>
+      <h4>🧪 <a href="https://mukhtabar.net">Media Lab</a> · mukhtabar.net</h4>
+      A space for independent-media innovation: research publications and methodological guides, programmes, articles, and calls for opportunities and trainings for journalists.
+      <br><br>
+      <code>Laravel</code> <code>Publications</code> <code>Programmes</code> <code>RTL</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h4>🧩 Also built</h4>
       <ul>
         <li><b>Team & operations system</b> — tasks, roles and workflows for a company team.</li>
-        <li><b>Media Lab platform</b> — content and training programmes.</li>
         <li><b>Clinics & beauty e-commerce</b> — bookings, products and admin.</li>
         <li><b>REST APIs</b> in Laravel — see <a href="https://github.com/MohammedShaladan123/apiLaravel">apiLaravel</a>.</li>
       </ul>
@@ -90,5 +99,5 @@ I'm a **full-stack web developer from Gaza, Palestine** 🇵🇸. I build produc
 ---
 
 <p align="center">
-  <b>Have a project in mind?</b> Let's build it. 👉 <a href="https://alsrr.com">alsrr.com</a> · <a href="https://laststory.info">laststory.info</a>
+  <b>Have a project in mind?</b> Let's build it. 👉 <a href="https://alsrr.com">alsrr.com</a> · <a href="https://laststory.info">laststory.info</a> · <a href="https://mukhtabar.net">mukhtabar.net</a>
 </p>
